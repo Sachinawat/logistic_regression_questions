@@ -618,3 +618,4 @@ plt.show()
 <br>
 
 
+**checkout this link** : https://medium.com/@sachinmawati/top-15-logistic-regression-interview-questions-and-answers-4a632de69539
